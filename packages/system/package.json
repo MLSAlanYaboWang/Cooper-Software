@@ -1,0 +1,13 @@
+{
+  "name": "system",
+  "version": "0.1.0",
+  "arch": "x86_64",
+  "description": "CooperOS system front-ends: help, cup and the CuInstaller text front-end.",
+  "relying": [],
+  "programs": [
+    "help.cpp",
+    "cup.cpp",
+    "cuinstaller.cpp"
+  ],
+  "auto": []
+}

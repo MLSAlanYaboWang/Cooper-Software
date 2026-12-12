@@ -1,0 +1,11 @@
+{
+  "name": "editor",
+  "version": "0.1.0",
+  "arch": "x86_64",
+  "description": "CooperOS line editor using a 64 KiB buffer and read/write/seek.",
+  "relying": [],
+  "programs": [
+    "edit.cpp"
+  ],
+  "auto": []
+}

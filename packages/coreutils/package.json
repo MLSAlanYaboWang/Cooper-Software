@@ -1,0 +1,17 @@
+{
+  "name": "coreutils",
+  "version": "0.1.0",
+  "arch": "x86_64",
+  "description": "CooperOS core command-line utilities: echo, cat, ls, cp, rm, mkdir and pwd.",
+  "relying": [],
+  "programs": [
+    "src/echo.cpp",
+    "src/cat.cpp",
+    "src/ls.cpp",
+    "src/cp.cpp",
+    "src/rm.cpp",
+    "src/mkdir.cpp",
+    "src/pwd.cpp"
+  ],
+  "auto": []
+}
